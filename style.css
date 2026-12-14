@@ -18,8 +18,13 @@ button { font: inherit; }
 .brand { display: inline-flex; align-items: center; gap: 11px; }
 .brand-mark { width: 43px; height: 43px; border: 1.5px solid var(--gold); border-radius: 50%; display: grid; place-items: center; color: var(--gold); font: 700 24px "Space Grotesk"; position: relative; }
 .brand-mark span { font-size: 9px; position: absolute; right: 5px; top: 4px; }
-.brand-name { font: 700 14px "Space Grotesk"; letter-spacing: .12em; line-height: 1.2; }
-.brand-name small { display: block; color: var(--gold); font-size: 10px; letter-spacing: .34em; margin-top: 4px; }
+brand-logo {
+  height: 55px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+  display: block;
+}
 .nav { display: flex; align-items: center; gap: 34px; font-size: 13px; color: #d5d1c8; }
 .nav a:hover, .text-link:hover { color: var(--gold); }
 .nav-contact { border: 1px solid var(--gold); color: var(--gold); padding: 9px 17px; border-radius: 3px; }
